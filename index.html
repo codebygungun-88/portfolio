@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+    />
+  </head>
+  <body>
+    <header>
+      <h2>Gungun</h2>
+
+      <nav class="navBar">
+        <a href="index.html">Home</a>
+        <a href="#about">About</a>
+        <a href="#feature">Skills</a>
+        <a href="">Experience</a>
+        <a href="#project">Projects</a>
+        <a href="#faq">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menuBtn"><i class="fa-solid fa-bars"></i></button>
+      <div class="menuContainer">
+        <div class="dropdown" id="dropdown">
+          <button class="closebtn">Close</button>
+          <a href="https://youtube.com/@YOUR_CHANNEL"
+            ><i class="fa-brands fa-youtube"></i> YouTube</a
+          >
+
+          <a href="https://github.com/codebygungun-88"
+            ><i class="fa-solid fa-code-pull-request"></i> GitHub</a
+          >
+
+          <a href="https://linkedin.com/in/YOUR-PROFILE">in LinkedIn</a>
+
+          <a href="./cv.pdf" download
+            ><i class="fa-solid fa-download"></i> Download CV</a
+          >
+        </div>
+      </div>
+    </header>
+    <main>
+      <section id="#Home" class="section-1">
+        <div class="container">
+          <div class="intro-card">
+            <h1>Welcome to My Portfolio</h1>
+            <div class="freelance">
+              <a href="">Available for Freelance Projects</a>
+            </div>
+            <p>
+                Creating Digital Experiences <br />
+                With Creativity & Code.
+                <div class="dateContainer">
+                    <p id="dateTime"></p>
+                </div>
+            </p>
+        </div>
+        <div class="img-card">
+            <img src="/images/portfolio.jpeg" alt="" />
+            <button class="img-intro">
+                <div><i class="fa-solid fa-paintbrush"></i></div>
+                <h3>Frontend Developer</h3>
+                <p>JavaScript | React UI</p>
+            </button>
+            
+            
+        </div>
+        
+    </div>
+    <div class="popup">
+        <button class="popup-close">X</button>
+        <p>
+            Hey! I am a Frontend Developer passionate about creating beautiful, responsive, and user-friendly websites. I enjoy learning new technologies, solving problems, and turning create ideas into interactive idea web experiences...... 
+        </p> 
+    </div>
+        
+        
+      </section>
+
+      <!-- Stats Section -->
+      <section class="stats-section" id="about" >
+        <div class="stats-heading">
+          <span>MY JOURNEY</span>
+          <h2>Numbers That <span>Speak.</span></h2>
+          <p>A little progress, a lot of creativity.</p>
+        </div>
+
+        <div class="stats-container">
+          <div class="stats-card">
+            <div class="stats-icon"><i class="fa-solid fa-laptop"></i></div>
+            <h2 class="counter" data-target="6">0</h2>
+            <p>Projects Completed</p>
+          </div>
+
+          <div class="stats-card">
+            <div class="stats-icon"><i class="fa-solid fa-bolt"></i></div>
+            <h2 class="counter" data-target="5">0</h2>
+            <p>Technologies Learned</p>
+          </div>
+
+          <div class="stats-card">
+            <div class="stats-icon"><i class="fa-solid fa-palette"></i></div>
+            <h2 class="counter" data-target="100">0</h2>
+            <p>Creative Ideas</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="project-section" id="project">
+
+    <h2>My Creative Works</h2>
+    <p>Some projects I've built with creativity and code.</p>
+
+    <div class="slider">
+
+        <button id="prevBtn">❮</button>
+
+        <div class="slide">
+            <div class="slider-track" id="sliderTrack">
+
+                <div class="project-card">
+                    <img src="/images/jaipur-circle.png" alt="Project 1">
+                    <h3>Jaipur Campus Circle</h3>
+                    <p>A student community website.</p>
+                </div>
+
+                <div class="project-card">
+                    <img src="/images/black-legend.png" alt="Project 2">
+                    <h3>Black Legend</h3>
+                    <p>A stylish motorcycle website.</p>
+                </div>
+
+                <div class="project-card">
+                    <img src="/images/pink-city.png" alt="Project 3">
+                    <h3>Pink City Travelers</h3>
+                    <p>A travel website for Jaipur.</p>
+                </div>
+
+                <div class="project-card">
+                    <img src="/images/figma.png" alt="Project 3">
+                    <h3>Figma Project(WsCube)</h3>
+                    <p>A practice project</p>
+                </div>
+
+                <div class="project-card">
+                    <img src="/images/shopnest.png" alt="Project 3">
+                    <h3>Shopnest</h3>
+                    <p>A faishonable website.</p>
+                </div>
+
+            </div>
+        </div>
+
+        <button id="nextBtn">❯</button>
+
+    </div>
+
+</section>
+    
+      <section class="featured-section" id="feature">
+
+    <div class="featured-heading">
+        <span>MY BEST WORK</span>
+        <h1>Featured <span>Project</span></h1>
+        <p>A closer look at one of my favourite creations.</p>
+    </div>
+
+    <div class="featured-container">
+
+        <div class="featured-image">
+            <img src="/images/jaipur-circle.png" alt="Campus Circle">
+        </div>
+
+        <div class="featured-info">
+
+            <span class="project-label">FEATURED PROJECT 01</span>
+
+            <h2>Jaipur Campus Circle</h2>
+
+            <p class="featured-description">
+                Jaipur Campus Circle is a student community website
+                designed to connect students from different colleges
+                across Jaipur. It helps students explore universities,
+                discover events and stay connected with campus life.
+            </p>
+
+            <h3>Project Overview</h3>
+
+            <p>
+                The main goal of this project was to create a simple,
+                attractive and user-friendly platform where students
+                can find useful college-related information.
+            </p>
+
+            <h3>Key Features</h3>
+
+            <ul>
+                <li>Multiple pages with easy navigation</li>
+                <li>College information and student community sections</li>
+                <li>Events and contact sections</li>
+                <li>Responsive website layout</li>
+            </ul>
+
+            <h3>Technologies Used</h3>
+
+            <div class="featured-tech">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>Tailwind CSS</span>
+            </div>
+
+            <div class="featured-buttons">
+                <a href="https://jaipurcampuscircle-5e8uahsqd-codebygungun88.vercel.app/" target="_blank">
+                    Live Preview 
+                </a>
+
+                <a href="https://github.com/codebygungun-88/Jaipur-Campus-Circle" target="_blank">
+                    GitHub 
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+     
+
+      <section class="faq-section" id="faq">
+        <div class="faq-heading">
+          <span>HAVE QUESTIONS?</span>
+          <h1>Frequently Asked <span>Questions</span></h1>
+          <p>Some things you might want to know about me.</p>
+        </div>
+
+        <div class="faq-container">
+          <div class="faq-card">
+            <div class="question">
+              <h3>Who am I?</h3>
+              <span id="clsbtn">+</span>
+            </div>
+            <p class="answer">
+              I'm Gungun, a passionate web developer who loves creating creative
+              and responsive websites.
+            </p>
+          </div>
+
+          <div class="faq-card">
+            <div class="question">
+              <h3>What technologies do I use?</h3>
+              <span>+</span>
+            </div>
+            <p class="answer">
+              I work with HTML, CSS, Tailwind CSS, JavaScript, React and
+              Node.js.
+            </p>
+          </div>
+
+          <div class="faq-card">
+            <div class="question">
+              <h3>How many projects have I completed?</h3>
+              <span>+</span>
+            </div>
+            <p class="answer">
+              I have completed 6 projects based on web development and frontend
+              design.
+            </p>
+          </div>
+
+          <div class="faq-card">
+            <div class="question">
+              <h3>Am I available for projects?</h3>
+              <span>+</span>
+            </div>
+            <p class="answer">
+              Yes! I'm open to learning opportunities and exciting
+              collaborations.
+            </p>
+          </div>
+
+          <div class="faq-card">
+            <div class="question">
+              <h3>How can you contact me?</h3>
+              <span>+</span>
+            </div>
+            <p class="answer">
+              You can connect with me through GitHub, LinkedIn or Email.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+
+    <div class="contact-heading">
+        <span>GET IN TOUCH</span>
+        <h1>Let's Work <span>Together</span></h1>
+        <p>Have a project in mind? Let's create something amazing.</p>
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+            <h2>Let's Talk!</h2>
+            <p>
+                I'm always excited to work on new projects
+                and creative ideas.
+            </p>
+
+            <div class="contact-detail">
+                <h4>Email</h4>
+                <p>sainigungun224@gmail.com</p>
+            </div>
+
+            <div class="contact-detail">
+                <h4>Contact</h4>
+                <p>9799198248</p>
+            </div>
+
+            <div class="contact-detail">
+                <h4>Follow Me</h4>
+                <p>GitHub | LinkedIn | Instagram</p>
+            </div>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+
+            <div class="input-group">
+                <label>Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
+                <small id="nameError"></small>
+            </div>
+
+            <div class="input-group">
+                <label>Email Address</label>
+                <input type="text" id="email" placeholder="Enter your email">
+                <small id="emailError"></small>
+            </div>
+
+            <div class="input-group">
+                <label>Your Message</label>
+                <textarea id="message" placeholder="Write your message..."></textarea>
+                <small id="messageError"></small>
+            </div>
+
+            <button type="submit">Send Message </button>
+
+            <p id="successMessage"></p>
+
+        </form>
+
+    </div>
+
+</section>
+    </main>
+
+    <footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <h2>Gungun<span>.</span></h2>
+            <p>
+                Creating beautiful digital experiences
+                with creativity, passion and code.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-social">
+            <h3>Connect With Me</h3>
+
+            <a href="https://github.com/codebygungun-88" target="_blank">GitHub</a>
+            <a href="#" target="_blank">LinkedIn</a>
+            <a href="#" target="_blank">Instagram</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Gungun. All Rights Reserved.</p>
+        <p>Designed & Built with ♡</p>
+    </div>
+
+</footer>
+  </body>
+  <script src="app.js"></script>
+</html>
